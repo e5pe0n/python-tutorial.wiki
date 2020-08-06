@@ -1,1 +1,1 @@
-Welcome to the python-guide wiki!
+Welcome to the python-tutorial wiki!
