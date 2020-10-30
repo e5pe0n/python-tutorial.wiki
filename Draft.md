@@ -163,21 +163,88 @@
 
 # System
 
-- sys
-  - exit
-  - pardir
 - os
+  - env
+    - environ()
+    - getenv()
+  - file/dir
+    - mkdir()
+    - makedirs()
+    - remove()
+      - delete a file
+    - rmdir()
+    - removedirs()
+    - renamne()
   - path
-    - isdir
-    - isfile
-    - exist
-    - basedir
-    - abspath
-    - basename
-    - splitext
+    - join()
+    - getcwd()
+    - isdir()
+    - isfile()
+    - exist()
+    - abspath()
+    - pardir()
+    - dirname()
+    - basename()
+    - splitext()
+    - scandir()
+      - DirEntry
+    - walk()
+      - file names
 - Path
+  - Path()
+    - pathsep is modified automatically
+  - parts
+  - parents
+  - parent
+  - name
+    - last path component
+  - suffix
+    - extension of the last path component
+  - suffixes
+    - extensions of the last path component
+  - stem
+    - last path component without the extension
+  - match()
+  - with_name()
+  - with_suffix()
+  - iterdir()
+  - glob()
+  - operator `/`
+  - exists()
+  - is_file()
+  - is_dir()
+  - resolve()
+  - mkdir(parents=False, exist_ok=False)
+  - rmdir()
+    - must be empty
+  - rename()
+  - open()
+  - read_text()
+  - write_text()
+- glob
+- shutil
+  - copy()
+  - copy2()
+  - copytree()
+  - rmtree()
+  - move()
 
 <br>
+
+- module
+  - `__name__`
+  - import
+    - the order to import
+    - a module has both a main function and a utility function
+      - 勤怠管理ツール
+      - ToDo List
+      - 健康管理ツール
+      - 収支管理
+      - 
+- sys
+  - argv
+  - exit
+  - pardir
 
 - datetime
   - datetime
@@ -185,9 +252,10 @@
   - timedelta
 - time
 
+
 # クラス
 
-- What is Class?
+- What is Class ?
   - constructor
   - instance
   - method
@@ -205,6 +273,7 @@
 <br>
 
 - Enum
+
 
 # Exception
 
